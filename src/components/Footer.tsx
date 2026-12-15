@@ -16,8 +16,8 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <a href="#home" className="nav-logo" onClick={(e) => { e.preventDefault(); go('home') }}>
-              <span className="logo-mark">MM</span>
-              <span>Mahmoud Moslhey</span>
+              <span className="logo-mark">M</span>
+              <span>Moslhey</span>
             </a>
             <p>{t('footer.tagline')}</p>
           </div>
