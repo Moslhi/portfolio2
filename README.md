@@ -4,6 +4,13 @@
 
 Premium bilingual (EN/AR) single-page portfolio with a 3D hero, interactive skills constellation, data-driven project case studies, contact form (email + WhatsApp), dark/light themes, RTL support, and a Vercel-ready serverless email backend.
 
+## Brand palette
+
+- Orange: `#F07824` and warm orange `#FF9A45`
+- Charcoal: `#111315` and graphite `#24282B`
+- Off-white: `#F5F5F5`
+- Purple is intentionally excluded from the visual identity.
+
 ## Stack
 
 React 18 · TypeScript · Vite · Three.js (React Three Fiber + drei) · Framer Motion · React Hook Form + Zod · Resend · CSS design-token system
