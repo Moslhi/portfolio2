@@ -1,14 +1,12 @@
+# Moslhey — Premium Full Stack Portfolio
 
-# Mahmoud Moslhey — Premium Full Stack Portfolio
+**Mahmoud Mohammed Moslhey** · Full Stack Developer | AI & Cloud/DevOps Enthusiast
 
-Premium bilingual (EN/AR) single-page portfolio with 3D hero, interactive skills
-constellation, data-driven project case studies, real contact form (email + WhatsApp),
-dark/light themes, RTL support and Vercel-ready serverless email backend.
+Premium bilingual (EN/AR) single-page portfolio with a 3D hero, interactive skills constellation, data-driven project case studies, contact form (email + WhatsApp), dark/light themes, RTL support, and a Vercel-ready serverless email backend.
 
 ## Stack
 
-React 18 · TypeScript · Vite · Three.js (React Three Fiber + drei) · Framer Motion ·
-React Hook Form + Zod · Resend (email) · CSS design-token system
+React 18 · TypeScript · Vite · Three.js (React Three Fiber + drei) · Framer Motion · React Hook Form + Zod · Resend · CSS design-token system
 
 ## Run locally
 
@@ -17,52 +15,35 @@ npm install
 npm run dev
 ```
 
-Copy `.env.example` to `.env` and fill the values.
+Copy `.env.example` to `.env` and configure the required values.
 
-> Note: `/api/contact` only exists when deployed on Vercel (or via `vercel dev`).
-> In plain `vite dev`, the form will show the error state with direct
-> Email / WhatsApp fallbacks — this is intentional, never a fake success.
+> `/api/contact` is available on Vercel or through `vercel dev`. With plain `vite dev`, the form uses its explicit error state and direct Email / WhatsApp fallbacks.
 
 ## Deploy (Vercel)
 
-1. Push the repo to GitHub and import it in Vercel.
-2. Add environment variables in Vercel → Settings → Environment Variables:
-   - `VITE_WHATSAPP_NUMBER=2011211117953`
-   - `VITE_WHATSAPP_DISPLAY=+20 112 1111 7953`
-   - `VITE_WHATSAPP_SECONDARY=+20 109 795 0437`
-   - `CONTACT_EMAIL=mahmoudmoslhey932@gmail.com`
-   - `RESEND_API_KEY=re_...`  (from resend.com — free tier works)
-   - `EMAIL_FROM=Portfolio <onboarding@resend.dev>`
-   - `EMAIL_REPLY_TO=mahmoudmoslhey932@gmail.com`
-   - `SITE_ORIGIN=https://your-domain.com`
-3. Deploy. The `api/contact.ts` function runs automatically as `/api/contact`.
+1. Import this repository into Vercel.
+2. Configure the environment variables listed in `.env.example`.
+3. Deploy, then set the canonical URL and Open Graph image in `index.html` to the production domain.
 
-After the first deploy, update `index.html` canonical URL and the OG image URL
-to your real domain.
+## Project structure
 
-## Structure
+- `api/contact.ts` — validated serverless contact endpoint with honeypot and rate limiting.
+- `src/i18n.tsx` — English/Arabic dictionary and RTL provider.
+- `src/data/projects.ts` — source of truth for projects, skills, journey, and links.
+- `src/styles/index.css` — design tokens, themes, responsive styles, and reduced-motion support.
+- `src/components/` — hero, 3D scene, skills, projects, case studies, architecture diagram, and contact UI.
+- `public/` — CV and visual assets.
 
-```
-api/contact.ts            serverless contact endpoint (validation, honeypot, rate limit, Resend)
-public/
-  cv/mahmoud-moslhey-cv.pdf
-  images/                 project visuals, portrait, OG image
-src/
-  i18n.tsx                EN/AR dictionary + provider (full RTL)
-  data/projects.ts        single source of truth for projects, skills, journey, links
-  styles/index.css        design tokens, dark/light themes, responsive, reduced-motion
-  components/
-    Hero.tsx + HeroScene.tsx   3D engineering workspace (R3F, pointer parallax, mobile fallback)
-    Skills.tsx            interactive technology constellation
-    Projects.tsx + CaseStudy.tsx + ArchitectureDiagram.tsx
-    Contact.tsx           real form -> /api/contact
-    ...
-```
+## Content and integrity
 
-## Content rules (kept from the master prompt)
+- Project facts are maintained in `src/data/projects.ts`.
+- Demo figures in visuals must remain clearly labeled as demo data.
+- No fabricated testimonials, metrics, clients, or work experience.
+- NOVA is presented as a supervision layer over PLC/SCADA, not as a replacement.
+- Health-related projects must retain clear medical-safety disclaimers.
 
-- All project facts come from `src/data/projects.ts` — edit there only.
-- Wayflow figures in UI images are demo data (labeled as such).
-- No fake testimonials, metrics, clients or experience anywhere.
-- NOVA is presented as a supervision layer over PLC/SCADA — never as a replacement.
-- Glocima / Baby Cry carry medical-safety disclaimers.
+---
+
+**Brand:** Moslhey  
+**Owner:** Mahmoud Mohammed Moslhey  
+**GitHub:** [@Moslhi](https://github.com/Moslhi)
