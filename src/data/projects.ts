@@ -28,7 +28,7 @@ export const projects: Project[] = [
     },
     technologies: ['React', 'TypeScript', 'ASP.NET Core', 'PostgreSQL', 'Docker', 'MQTT', 'EMQX'],
     image: '/images/nova-dashboard.png',
-    accent: '#22d3ee',
+    accent: '#F07824',
     architecture: ['PLC / SCADA (existing layer)', 'Industrial Gateway', 'MQTT broker · EMQX', 'ASP.NET Core API', 'PostgreSQL', 'NOVA React Dashboard'],
     caseStudy: {
       problem: {
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     },
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Shadcn/UI', 'TanStack Query', 'Zod', 'Supabase', 'PostgreSQL'],
     image: '/images/wayflow.png',
-    accent: '#3b82f6',
+    accent: '#FF9A45',
     live: 'https://wayflow-assist.lovable.app',
     github: 'https://github.com/mdoga607-dev/wayflow-assist.git',
     demoData: true,
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     },
     technologies: ['Python', 'Deep Learning', 'Computer Vision', 'CNN'],
     image: '/images/glocima.png',
-    accent: '#8b5cf6',
+    accent: '#D9651B',
     disclaimer: 'glocima',
     architecture: ['Retinal scan upload', 'Image preprocessing', 'CNN model', 'Classification', 'Heatmap + confidence report'],
     caseStudy: {
@@ -146,7 +146,7 @@ export const projects: Project[] = [
     },
     technologies: ['Flutter', 'Dart', 'Supabase', 'Google ML Kit'],
     image: '/images/baby-cry-analyzer.png',
-    accent: '#e879f9',
+    accent: '#F6A45D',
     disclaimer: 'baby',
     architecture: ['Microphone input', 'Audio analysis · ML Kit', 'Cry classification', 'Care recommendations', 'PDF health report'],
     caseStudy: {
@@ -185,7 +185,7 @@ export const projects: Project[] = [
     },
     technologies: ['Next.js', 'TypeScript', 'AI SDK', 'Vercel'],
     image: '/images/ai-chatbot.png',
-    accent: '#60a5fa',
+    accent: '#D9651B',
     architecture: ['Next.js UI', 'AI SDK', 'Provider adapter layer', 'Streaming response', 'Vercel edge deployment'],
     caseStudy: {
       problem: {
