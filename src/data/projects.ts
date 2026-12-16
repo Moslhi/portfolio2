@@ -249,7 +249,7 @@ export const journey: { en: string; ar: string; detail?: { en: string; ar: strin
 ]
 
 export const links = {
-  email: 'mahmoudmoslhey932@gmail.com',
+  email: 'moslhiwork23@gmail.com',
   github: 'https://github.com/Moslhi',
   linkedin: 'https://www.linkedin.com/in/mahmoud-moslhey-272392367',
   cv: '/cv/mahmoud-moslhey-cv.pdf',
