@@ -79,7 +79,7 @@ export default function Contact() {
         return t('contact.invalidEmail')
       case 'message':
         return lang === 'ar'
-          ? 'Ø§ÙƒØªØ¨ Ø±Ø³Ø§Ù„Ø© Ù„Ø§ ØªÙ‚Ù„ Ø¹Ù† 10 Ø£Ø­Ø±Ù.'
+          ? 'اكتب رسالة لا تقل عن 10 أحرف.'
           : 'Please enter at least 10 characters.'
       case 'name':
       case 'subject':
@@ -101,9 +101,9 @@ export default function Contact() {
             <h2 className="cta-title">
               {lang === 'ar' ? (
                 <>
-                  Ø¹Ù†Ø¯Ùƒ ÙÙƒØ±Ø©ØŸ
+                  عندك فكرة؟
                   <br />
-                  <span className="grad">ÙŠÙ„Ø§ Ù†Ø¨Ù†ÙŠÙ‡Ø§.</span>
+                  <span className="grad">يلا نبنيها.</span>
                 </>
               ) : (
                 <>
