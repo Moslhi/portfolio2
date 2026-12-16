@@ -90,14 +90,7 @@ export default function Hero() {
               fetchPriority="high"
             />
           </div>
-          <motion.div className="portrait-chip chip-1" animate={{ y: [0, -10, 0], rotateZ: [-2, 0, -2] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
-            <b>SELECTED PROJECTS</b>
-            ERP · IoT · AI · MOBILE
-          </motion.div>
-          <motion.div className="portrait-chip chip-2" animate={{ y: [0, 9, 0], rotateZ: [1, 0, 1] }} transition={{ duration: 5.8, repeat: Infinity, ease: 'easeInOut' }}>
-            <b>FULL STACK</b>
-            REACT · .NET · NODE · FLUTTER
-          </motion.div>
+          
           <div className="portrait-index mono">01 <span /> MOSLHEY</div>
         </motion.div>
       </div>
