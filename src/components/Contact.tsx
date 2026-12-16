@@ -54,16 +54,20 @@ export default function Contact() {
     setStatus('sending')
 
     try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
-      })
+      const body = [
+        `Name: ${data.name}`,
+        `Email: ${data.email}`,
+        data.phone ? `Phone: ${data.phone}` : '',
+        data.company ? `Company: ${data.company}` : '',
+        `Project: ${data.projectType || 'Not specified'}`,
+        `Budget: ${data.budget || 'Not specified'}`,
+        `Preferred contact: ${data.preferredContact || 'Not specified'}`,
+        '',
+        data.message,
+      ].filter(Boolean).join('\\n')
 
-      if (!res.ok) {
-        throw new Error()
-      }
-
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}&su=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`
+      window.open(gmailUrl, '_blank', 'noopener,noreferrer')
       setStatus('ok')
       reset()
     } catch {
@@ -127,7 +131,7 @@ export default function Contact() {
                 {t('contact.whatsappMe')}
               </a>
 
-              <a className="btn btn-ghost" href={`mailto:${links.email}`}>
+              <a className="btn btn-ghost" href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}`} target="_blank" rel="noopener noreferrer">
                 <Mail size={16} />
                 {t('contact.emailMe')}
               </a>
@@ -405,7 +409,7 @@ export default function Contact() {
 
                   <div>
                     <h4>{t('contact.success.t')}</h4>
-                    <p>{t('contact.success.d')}</p>
+                    <p>{lang === 'ar' ? 'تم فتح نافذة إنشاء رسالة في Gmail. راجع البيانات واضغط إرسال لإتمام الإرسال.' : 'A Gmail compose window is open. Review the details and press Send to deliver your message.'}</p>
                   </div>
                 </motion.div>
               )}
