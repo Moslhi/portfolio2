@@ -160,7 +160,7 @@ export const projects: Project[] = [
       },
       solution: {
         en: 'A Flutter app using Google ML Kit for on-device audio analysis, Supabase for data, plus smart nanny sounds, a medical chatbot, IoT simulation and PDF health reports.',
-        ar: 'تطبيق Flutter بيستخدم Google ML Kit لتحليل الصوت على الجهاز، و Supabase للبيانات، مع أصوات تهدئة و chatbot طبي ومحاكاة Ioت وتقارير PDF.',
+        ar: 'تطبيق Flutter بيستخدم Google ML Kit لتحليل الصوت على الجهاز، و Supabase للبيانات، مع أصوات تهدئة و chatbot طبي ومحاكاة IoT وتقارير PDF.',
       },
       features: [
         { en: 'AI baby-cry analysis', ar: 'تحليل ذكي لبكاء الرضيع' },
@@ -190,11 +190,11 @@ export const projects: Project[] = [
     caseStudy: {
       problem: {
         en: 'Conversational interfaces need to feel instant — waiting for a full response before rendering breaks the experience.',
-        ar: 'واجهات المحادثة لازم تحس إنها فورية — الاستنارة للرد الكامل قبل العرض بيكسر التجربة.',
+        ar: 'واجهات المحادثة لازم تحس إنها فورية — الانتظار للرد الكامل قبل العرض بيكسر التجربة.',
       },
       goal: {
         en: 'Build a chat interface with streaming responses and a provider layer that can switch between AI backends.',
-        ar: 'بناء واجهة محادثة بردود متدفقة وطبقة مزودين تقدر تتبديل بين خدمات AI.',
+        ar: 'بناء واجهة محادثة بردود متدفقة وطبقة مزودين يمكنها التبديل بين خدمات AI.',
       },
       solution: {
         en: 'A Next.js + TypeScript chatbot using the AI SDK for streaming, with a clean conversational interface, deployed on Vercel.',
