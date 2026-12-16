@@ -69,7 +69,7 @@ const ar: Record<string, any> = {
   'hero.viewProjects': 'شوف المشاريع', 'hero.contactMe': 'كلمني', 'hero.downloadCV': 'حمّل السيرة الذاتية',
   'hero.location': 'بنها، القليوبية، مصر',
   'about.label': 'مين أنا', 'about.title1': 'أبني برمجيات تشمل', 'about.title2': 'الواجهات، الباك إند، الذكاء الاصطناعي، IoT والموبايل.',
-  'about.body': 'مطوّر Full Stack بخبرة عملية في بناء تطبيقات ويب وموبايل باستخدام React و TypeScript و Node.js و ASP.NET Core و Flutter و PostgreSQL و Supabase. بيّلي أحوّل المتطلبات التقنية المعقّدة لمنتجات قابلة للاستخدام — من أنظمة ERP ولوحات مراقبة IoT صناعية لتطبيقات ذكاء اصطناعي وموبايل.',
+  'about.body': 'مطوّر Full Stack بخبرة عملية في بناء تطبيقات ويب وموبايل باستخدام React و TypeScript و Node.js و ASP.NET Core و Flutter و PostgreSQL و Supabase. بحب أحوّل المتطلبات التقنية المعقّدة لمنتجات قابلة للاستخدام — من أنظمة ERP ولوحات مراقبة IoT صناعية لتطبيقات ذكاء اصطناعي وموبايل.',
   'about.cap.frontend': 'الواجهات', 'about.cap.frontend.d': 'React, Next.js, TypeScript, Tailwind',
   'about.cap.backend': 'الباك إند', 'about.cap.backend.d': 'Node.js, Express, ASP.NET Core, REST APIs',
   'about.cap.ai': 'الذكاء الاصطناعي', 'about.cap.ai.d': 'Python, تعلّم عميق, رؤية حاسوبية',
