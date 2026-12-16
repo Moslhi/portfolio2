@@ -6,6 +6,20 @@ import HeroScene from './HeroScene'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
+async function downloadCV() {
+  const response = await fetch('/cv/mahmoud-moslhey-cv.pdf.b64')
+  if (!response.ok) throw new Error('CV file is not available')
+  const encoded = (await response.text()).trim()
+  const binary = atob(encoded)
+  const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0))
+  const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }))
+  const anchor = document.createElement('a')
+  anchor.href = url
+  anchor.download = 'Mahmoud_Moslhey_CV.pdf'
+  anchor.click()
+  URL.revokeObjectURL(url)
+}
+
 export default function Hero() {
   const { t, lang } = useI18n()
   const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -46,7 +60,7 @@ export default function Hero() {
               {t('hero.viewProjects')} <ArrowRight size={16} style={lang === 'ar' ? { transform: 'scaleX(-1)' } : undefined} />
             </button>
             <button className="btn btn-ghost" onClick={() => go('contact')}>{t('hero.contactMe')}</button>
-            <a className="btn btn-ghost" href={links.cv} download><FileDown size={16} /> {t('hero.downloadCV')}</a>
+            <button className="btn btn-ghost" type="button" onClick={downloadCV}><FileDown size={16} /> {t('hero.downloadCV')}</button>
           </motion.div>
 
           <motion.div className="hero-socials" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.8, delay: 0.55 }}>
@@ -75,11 +89,6 @@ export default function Hero() {
               loading="eager"
               fetchPriority="high"
             />
-            <div className="portrait-caption">
-              <span className="portrait-caption-kicker">PORTFOLIO / 2026</span>
-              <strong>MAHMOUD MOSLHEY</strong>
-              <span>FULL STACK DEVELOPER <i /> AI BUILDER</span>
-            </div>
           </div>
           <motion.div className="portrait-chip chip-1" animate={{ y: [0, -10, 0], rotateZ: [-2, 0, -2] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
             <b>SELECTED PROJECTS</b>
