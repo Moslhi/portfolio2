@@ -87,7 +87,7 @@ export default function Hero() {
             <img src="/images/portrait.jpg" alt="Mahmoud Mohammed Moslhey" loading="eager" />
           </div>
           <motion.div className="portrait-chip chip-1" animate={{ y: [0, -8, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}>
-            <b>5+ PROJECTS</b>
+            <b>SELECTED PROJECTS</b>
             ERP · IoT · AI · MOBILE
           </motion.div>
           <motion.div className="portrait-chip chip-2" animate={{ y: [0, 8, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}>
