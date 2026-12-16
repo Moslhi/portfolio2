@@ -69,7 +69,6 @@ export const projects: Project[] = [
     image: '/images/wayflow.png',
     accent: '#FF9A45',
     live: 'https://wayflow-assist.lovable.app',
-    github: 'https://github.com/mdoga607-dev/wayflow-assist.git',
     demoData: true,
     architecture: ['React SPA', 'TanStack Query + Zod', 'Supabase Auth & APIs', 'PostgreSQL triggers & RLS', 'Real-time notifications'],
     caseStudy: {
