@@ -28,7 +28,7 @@ export const projects: Project[] = [
     },
     technologies: ['React', 'TypeScript', 'ASP.NET Core', 'PostgreSQL', 'Docker', 'MQTT', 'EMQX'],
     image: '/images/nova-dashboard.png',
-    accent: '#F07824',
+    accent: '#0D8F65',
     architecture: ['PLC / SCADA (existing layer)', 'Industrial Gateway', 'MQTT broker · EMQX', 'ASP.NET Core API', 'PostgreSQL', 'NOVA React Dashboard'],
     caseStudy: {
       problem: {
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     },
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Shadcn/UI', 'TanStack Query', 'Zod', 'Supabase', 'PostgreSQL'],
     image: '/images/wayflow.png',
-    accent: '#FF9A45',
+    accent: '#38C995',
     live: 'https://wayflow-assist.lovable.app',
     demoData: true,
     architecture: ['React SPA', 'TanStack Query + Zod', 'Supabase Auth & APIs', 'PostgreSQL triggers & RLS', 'Real-time notifications'],
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     },
     technologies: ['Python', 'Deep Learning', 'Computer Vision', 'CNN'],
     image: '/images/glocima.png',
-    accent: '#D9651B',
+    accent: '#087A56',
     disclaimer: 'glocima',
     architecture: ['Retinal scan upload', 'Image preprocessing', 'CNN model', 'Classification', 'Heatmap + confidence report'],
     caseStudy: {
@@ -145,7 +145,7 @@ export const projects: Project[] = [
     },
     technologies: ['Flutter', 'Dart', 'Supabase', 'Google ML Kit'],
     image: '/images/baby-cry-analyzer.png',
-    accent: '#F6A45D',
+    accent: '#54B68C',
     disclaimer: 'baby',
     architecture: ['Microphone input', 'Audio analysis · ML Kit', 'Cry classification', 'Care recommendations', 'PDF health report'],
     caseStudy: {
@@ -185,7 +185,7 @@ export const projects: Project[] = [
     technologies: ['Next.js', 'TypeScript', 'AI SDK', 'Tailwind CSS', 'Neon PostgreSQL', 'Auth.js'],
     github: 'https://github.com/Moslhi/nextjs-ai-chatbot',
     image: '/images/ai-chatbot.png',
-    accent: '#D9651B',
+    accent: '#087A56',
     architecture: ['Next.js App Router', 'AI SDK + AI Gateway', 'Streaming chat interface', 'Auth.js authentication', 'Neon PostgreSQL + Vercel Blob'], 
     caseStudy: {
       problem: {
