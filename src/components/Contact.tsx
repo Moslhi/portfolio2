@@ -142,7 +142,7 @@ export default function Contact() {
         <div className="contact-grid">
           <div>
             <Reveal delay={0.05}>
-              <a className="contact-info-card" href={`mailto:${links.email}`}>
+              <a className="contact-info-card" href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}`} target="_blank" rel="noopener noreferrer">
                 <div className="ci">
                   <Mail size={19} />
                 </div>
@@ -441,7 +441,7 @@ export default function Contact() {
                     >
                       <a
                         className="btn btn-ghost btn-sm"
-                        href={`mailto:${links.email}`}
+                        href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}`} target="_blank" rel="noopener noreferrer"
                       >
                         <Mail size={13} />
                         {t('contact.emailMe')}
